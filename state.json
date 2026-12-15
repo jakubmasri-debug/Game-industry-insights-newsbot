@@ -75,6 +75,11 @@
       "date": "Coming soon",
       "name": "The Witcher 3: Wild Hunt — Songs of the Past"
     },
+    "the witcher 4": {
+      "appid": "5660540",
+      "date": "To be announced",
+      "name": "The Witcher 4"
+    },
     "total war: warhammer 40,000": {
       "appid": "4199910",
       "date": "To be announced",
@@ -102,20 +107,20 @@
     }
   },
   "wishlist": {
-    "ark 2": 12,
-    "blight: survival": 5,
+    "ark 2": 14,
+    "blight: survival": 6,
     "deadlock": 1,
     "dear passengers": 2,
     "fable": 4,
-    "ill": 10,
+    "ill": 11,
     "kingmakers": 8,
     "light no fire": 3,
-    "metro 2039": 13,
-    "resident evil veronica": 6,
-    "soulframe": 11,
-    "the witcher 3: wild hunt — songs of the past": 14,
+    "metro 2039": 12,
+    "resident evil veronica": 5,
+    "soulframe": 10,
+    "the witcher 3: wild hunt — songs of the past": 15,
+    "the witcher 4": 13,
     "total war: warhammer 40,000": 7,
-    "unrecord": 15,
     "witchbrook": 9
   }
 }
